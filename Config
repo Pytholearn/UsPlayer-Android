@@ -1,8 +1,8 @@
 {
-  "android_version": "1.0.20",
-  "android_version_code": 10020,
-  "android_download": "https://github.com/Pytholearn/UsPlayer-Android/releases/download/v1.0.20/UsPlayer-1.0.20.apk",
-  "android_sha256": "0d06e87b8837a9e327f9eed63fc02162046b15656bc8ce35593a49300e640209",
+  "android_version": "1.0.21",
+  "android_version_code": 10021,
+  "android_download": "https://github.com/Pytholearn/UsPlayer-Android/releases/download/v1.0.21/UsPlayer-1.0.21.apk",
+  "android_sha256": "5b5d3e79cdee6fe38e8c274030582d342278027ca93ce7a5197a31c805490606",
   "android_min_version": "",
 
   "relay": "91.216.217.119:24700",
@@ -17,5 +17,5 @@
   "notice": "",
   "notice_until": "",
   "notes": "",
-  "updated": "2026-11-04"
+  "updated": "2026-12-08"
 }
