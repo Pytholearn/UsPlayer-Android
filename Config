@@ -1,8 +1,8 @@
 {
-  "android_version": "1.0.23",
-  "android_version_code": 10023,
-  "android_download": "https://github.com/Pytholearn/UsPlayer-Android/releases/download/v1.0.23/UsPlayer-1.0.23.apk",
-  "android_sha256": "42dd750c957ed162a91aa391bdce65e7e22e4acdfca16e986c7f469b88a74216",
+  "android_version": "1.0.24",
+  "android_version_code": 10024,
+  "android_download": "https://github.com/Pytholearn/UsPlayer-Android/releases/download/v1.0.24/UsPlayer-1.0.24.apk",
+  "android_sha256": "b8e494e378dc798dba4c7739e006fd09fbc5edf7c8c1ed332ffc005b05066a50",
   "android_min_version": "",
 
   "relay": "91.216.217.119:24700",
@@ -17,5 +17,5 @@
   "notice": "",
   "notice_until": "",
   "notes": "",
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
